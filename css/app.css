@@ -30,7 +30,8 @@ textarea { width: 100%; border: 1.5px solid var(--ink); padding: 12px 14px; font
 .verdict-badge.kill { background: #DC2626; color: #fff; border-color: #DC2626; }
 .grid { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(290px, 1fr); gap: 16px; align-items: start; }
 .agents { display: grid; gap: 12px; }
-.msg { border: 1.5px solid var(--ink); border-left-width: 6px; padding: 14px 16px; background: #fff; display: grid; gap: 6px; }
+.msg { border: 1.5px solid var(--ink); border-left-width: 6px; padding: 14px 16px; background: #fff; display: grid; gap: 6px; animation: enter 220ms ease; }
+@keyframes enter { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 .msg.skeptic { border-left-color: var(--skeptic); }
 .msg.pragmatist { border-left-color: var(--pragmatist); }
 .msg.engineer { border-left-color: var(--engineer); }
