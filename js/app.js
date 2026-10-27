@@ -50,5 +50,6 @@ PRESETS.forEach((p, idx) => {
 });
 
 input.value = PRESETS[2].text;
+input.addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') runDebate(); });
 document.getElementById('runBtn').onclick = runDebate;
 runDebate();
